@@ -1,6 +1,6 @@
 # Pietro Risi — Open Exploratory Research Index
 
-This is a directory of seven separately archived, unreviewed research projects. Their results may be negative, restricted to toy models, or conditional on assumptions. The original Zenodo records provide historical provenance.
+This directory began with seven separately archived, unreviewed research projects and also lists additional research archives below. Their results may be negative, restricted to toy models, or conditional on assumptions. The original Zenodo records provide historical provenance.
 
 Each research repository has an independently updated version and Release; do not treat every prior version as a new topic. Other user-owned repositories (including CoreLang) are not modified.
 
@@ -38,3 +38,15 @@ All seven repository ZIPs now contain `LICENSE_POLICY.md`, `RIGHTS_SCOPE_MATRIX.
 
 <!-- CC_CAUSAL_EXPANSION GITHUB LINK -->
 [CC_CAUSAL_EXPANSION](https://github.com/pietrorisipr-2025/cc-causal-expansion) is an exploratory, extensively AI-assisted record on causal-light kinematics, causal sets and conditional quantum growth (not peer-reviewed). The current scientific checkpoint is **v1.03**, with a 374-page cumulative working notebook, a six-page English overview, LaTeX and 104 figures, plus a dated correction to the historical XL claim. No autonomous cosmological H(z) law was derived.
+
+
+## Additional research archive — Gravitating radiation without rest mass (GMC)
+
+<!-- GMC GITHUB LINK -->
+**Gravitating radiation without rest mass: conditional obstructions to dynamical and optical cosmic acceleration** — v0.53.0.
+
+- Author: Pietro Risi. Author-supplied [Zenodo record 24981166](https://zenodo.org/records/24981166) / [DOI 10.5281/zenodo.24981166](https://doi.org/10.5281/zenodo.24981166). Public record availability has not been independently verified in this update.
+- GitHub mirror: `gravitational-massless-coupling` (repository creation and file upload pending).
+- Scientific status: CONDITIONAL_MATHEMATICAL_OBSTRUCTIONS; substantially AI-assisted, not human peer-reviewed. The model-specific bounds include sufficient conditions for all-future deceleration in independent vector wave bands and a uniform optical redshift bound z < 0.344 under specified assumptions. No explanation of dark energy or scientific priority is established; numerical reproduction uses the same PDE solver.
+- Distribution prepared: compact English preprint (23 pages), historical master (240 pages), LaTeX source, computational supplement and AI-methodology disclosure. CC BY 4.0 for original documents and data; MIT for original code, subject to rights scope.
+- Related research: [mass-energy-provenance-audit](https://github.com/pietrorisipr-2025/mass-energy-provenance-audit) and [photon-propagation-histories](https://github.com/pietrorisipr-2025/photon-propagation-histories). GMC is a separate project, not a replacement for either.
