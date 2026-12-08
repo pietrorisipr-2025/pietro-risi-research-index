@@ -46,7 +46,7 @@ All seven repository ZIPs now contain `LICENSE_POLICY.md`, `RIGHTS_SCOPE_MATRIX.
 **Gravitating radiation without rest mass: conditional obstructions to dynamical and optical cosmic acceleration** — v0.53.0.
 
 - Author: Pietro Risi. Author-supplied [Zenodo record 24981166](https://zenodo.org/records/24981166) / [DOI 10.5281/zenodo.24981166](https://doi.org/10.5281/zenodo.24981166). Public record availability has not been independently verified in this update.
-- GitHub mirror: `gravitational-massless-coupling` (repository creation and file upload pending).
+- GitHub mirror: [gravitational-massless-coupling](https://github.com/pietrorisipr-2025/gravitational-massless-coupling) (public repository initialized; remaining distribution files pending upload).
 - Scientific status: CONDITIONAL_MATHEMATICAL_OBSTRUCTIONS; substantially AI-assisted, not human peer-reviewed. The model-specific bounds include sufficient conditions for all-future deceleration in independent vector wave bands and a uniform optical redshift bound z < 0.344 under specified assumptions. No explanation of dark energy or scientific priority is established; numerical reproduction uses the same PDE solver.
 - Distribution prepared: compact English preprint (23 pages), historical master (240 pages), LaTeX source, computational supplement and AI-methodology disclosure. CC BY 4.0 for original documents and data; MIT for original code, subject to rights scope.
 - Related research: [mass-energy-provenance-audit](https://github.com/pietrorisipr-2025/mass-energy-provenance-audit) and [photon-propagation-histories](https://github.com/pietrorisipr-2025/photon-propagation-histories). GMC is a separate project, not a replacement for either.
